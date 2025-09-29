@@ -112,36 +112,36 @@ A comprehensive, feature-rich bus reservation system designed for the Sri Lankan
 <div align="center">
 
 ### 🎫 New Booking Interface
-![Booking Interface](<img width="1193" height="826" alt="image" src="https://github.com/user-attachments/assets/92f30f41-c16c-4218-8ace-946e3c24c134" />
-)
+![Booking Interface]<img width="1193" height="826" alt="image" src="https://github.com/user-attachments/assets/92f30f41-c16c-4218-8ace-946e3c24c134" />
+
 *Streamlined booking form with passenger details, route selection, and integrated seat booking*
 
 ---
 
 ### 🪑 Interactive Seat Selection
-![Seat Selection](<img width="811" height="894" alt="image" src="https://github.com/user-attachments/assets/5996de87-420b-4d5b-9f3e-ce82efb6b1f2" />
-)
+![Seat Selection]<img width="811" height="894" alt="image" src="https://github.com/user-attachments/assets/5996de87-420b-4d5b-9f3e-ce82efb6b1f2" />
+
 *Visual seat map with color-coded availability - Green (Available), Yellow (Selected), Red (Booked)*
 
 ---
 
 ### 🗺️ Routes Management
-![Routes Management](<img width="1402" height="821" alt="image" src="https://github.com/user-attachments/assets/92e39c3d-a28c-4fd4-9a2b-f749e2a62194" />
-)
+![Routes Management]<img width="1402" height="821" alt="image" src="https://github.com/user-attachments/assets/92e39c3d-a28c-4fd4-9a2b-f749e2a62194" />
+
 *Comprehensive route management with distance, duration, and fare information*
 
 ---
 
 ### 🚍 Bus Fleet Overview
-![Bus Fleet](<img width="1401" height="823" alt="image" src="https://github.com/user-attachments/assets/a2471fe1-b21a-4b4f-86aa-2026f76e4b0c" />
-)
+![Bus Fleet]<img width="1401" height="823" alt="image" src="https://github.com/user-attachments/assets/a2471fe1-b21a-4b4f-86aa-2026f76e4b0c" />
+
 *Complete fleet inventory with real-time status and staff assignments*
 
 ---
 
 ### 👥 Staff Management
-![Staff Management](<img width="1397" height="815" alt="image" src="https://github.com/user-attachments/assets/17499b63-f0e9-419c-a134-6e6340d12540" />
-)
+![Staff Management]<img width="1397" height="815" alt="image" src="https://github.com/user-attachments/assets/17499b63-f0e9-419c-a134-6e6340d12540" />
+
 *Driver and conductor database with license, contact, and salary tracking*
 
 ---
@@ -153,15 +153,15 @@ A comprehensive, feature-rich bus reservation system designed for the Sri Lankan
 ---
 
 ### 📍 Real-Time Bus Tracking
-![Bus Tracking](<img width="1396" height="817" alt="image" src="https://github.com/user-attachments/assets/414ba5eb-f314-4921-a2f1-11613b43373f" />
-)
+![Bus Tracking]<img width="1396" height="817" alt="image" src="https://github.com/user-attachments/assets/414ba5eb-f314-4921-a2f1-11613b43373f" />
+
 *Live tracking interface with progress visualization and ETA information*
 
 ---
 
 ### 🎟️ Digital Mobile Ticket
-![Mobile Ticket](<img width="1400" height="815" alt="image" src="https://github.com/user-attachments/assets/fe5a2a80-2cf9-437d-869f-f7a56619e709" />
-)
+![Mobile Ticket]<img width="1400" height="815" alt="image" src="https://github.com/user-attachments/assets/fe5a2a80-2cf9-437d-869f-f7a56619e709" />
+
 *QR-enabled digital ticket with complete journey details in English and Sinhala*
 
 </div>
