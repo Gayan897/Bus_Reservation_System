@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🚌 Bus Reservation System
 
@@ -109,7 +109,7 @@ A comprehensive, feature-rich bus reservation system designed for the Sri Lankan
 
 ## 📸 Screenshots
 
-<div align="center">
+
 
 ### 🎫 New Booking Interface
 ![Booking Interface]<img width="1193" height="826" alt="image" src="https://github.com/user-attachments/assets/92f30f41-c16c-4218-8ace-946e3c24c134" />
@@ -170,7 +170,7 @@ A comprehensive, feature-rich bus reservation system designed for the Sri Lankan
 
 ## 🛠️ Technology Stack
 
-<div align="center">
+
 
 | Category | Technology |
 |----------|-----------|
@@ -368,7 +368,6 @@ UNIQUE(bus_id, journey_date, seat_number)
 
 The system includes pre-loaded data for immediate testing:
 
-<div align="center">
 
 | Category | Count | Details |
 |----------|-------|---------|
@@ -430,7 +429,6 @@ Available categories:
 
 ## 🔮 Future Enhancements
 
-<div align="center">
 
 ### Development Roadmap
 
